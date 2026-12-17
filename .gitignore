@@ -1,0 +1,31 @@
+# --- Python ---------------------------------------------------------------
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# --- Your Goodnotes login (a full browser profile: treat it like a password)
+gn_session_data/
+
+# --- Exported PDFs, run logs and watchdog state ----------------------------
+Exports_GoodNotes/
+*.log
+
+# --- Personal state / machine-specific settings ---------------------------
+metadata.json
+metadata.json.bak*
+config.json
+.export.lock
+.export_in_progress.json
+.export_stalled.log
+.pw_downloads/
+
+# --- OS / editor cruft -----------------------------------------------------
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+.idea/
+.vscode/
